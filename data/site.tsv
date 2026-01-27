@@ -5,8 +5,9 @@ safeName	amadeusweb-work
 iconName	AW Works for YOU
 footer-message	By Insisting and Testing Everything, In this Sanatana Dharma, we find the basis of [Future] World Religion.
 siteMenuName	YOUR World
-sections	opus
+sections	opus, adventures
 local-url	http://localhost/work/
 live-url	https://amadeusweb.world/work/
 showIn	authors
 year	2019
+github-repo	amadeus-web-world/work
