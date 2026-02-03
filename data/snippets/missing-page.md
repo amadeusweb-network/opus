@@ -1,5 +1,5 @@
 <!--googleoff: all-->
-## Aw, Snap! &mdash; %siteName%
+## AW, Snap! &mdash; %siteName%
 
 > Oops, This is a **default page** JUSTBR
 > Probably because you area meant to **click a link below** JUSTBR
