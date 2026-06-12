@@ -15,11 +15,9 @@ $op[] = htmlUX::keyOf(htmlUX::artAllClose);
 
 sectionId(nodeValue(), 'container my-4');
 
-/*
 echo htmlUX::valueOf(htmlUX::cbOPEN);
 renderAny(__DIR__ . '/_/signup/_meta.md');
 echo htmlUX::valueOf(htmlUX::cbCLOSE);
-*/
 
 $op = ENGAGESANSCB . implode(NEWLINES2, $op);
 renderWith($op, renderSET::create(features::engage)->echo()->noParas()->noCB());
