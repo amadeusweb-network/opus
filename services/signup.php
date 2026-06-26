@@ -16,10 +16,10 @@ $op[] = htmlUX::keyOf(htmlUX::artAllClose);
 sectionId(nodeValue(), 'container my-4');
 
 echo htmlUX::valueOf(htmlUX::cbOPEN);
-renderAny(__DIR__ . '/_/signup/_meta.md');
+renderAny(__DIR__ . '/signup--meta==.md');
 echo htmlUX::valueOf(htmlUX::cbCLOSE);
 
-$op = ENGAGESANSCB . implode(NEWLINES2, $op);
+$op = ENGAGESANSCB . '%engage-note-above%' . implode(NEWLINES2, $op) . '%engage-note%';
 renderWith($op, renderSET::create(features::engage)->echo()->noParas()->noCB());
 
 sectionEnd();
