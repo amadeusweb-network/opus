@@ -6,7 +6,24 @@ A setup fee of 3k is requested at this stage, payable to either Sukaina Namazi o
 > %upi-imran-textbox%
 > %upi-uma-textbox%
 
-* If needed, kindly tick this point and **ask any clarifications** in the textbox that appears.
+[new-article-100]
+
+## Finances and Goodwill
+
+Kindly dont mistake us, ours is an eager to serve network that simply cannot afford to do free work anymore.
+
+* Let us know how much you transferred.
+* Attach a screenshot in the drafted email
+* Whom else are you willing to support / what goodwill to the network.
+* If you are under invitation from Imran or one of our members, kindly mention so.
+* If finances are a problem, let us know what payment schedule is reasonable for you.
+* If you intend to derive business or personal profit to you, what are you willing to give back to the network in return.
+
+[new-article-100]
+
+## Payments and Clarification
+
+* If needed, kindly tick this point and **ask any clarifications** on our fee structure.
 * An amount of 10k non returnable toward **annual hosting and platform fees** is required when we begin development.
 * Further, a balance payment of at least 15k will be required depending on the **exact scope determined** or the **actual effort taken** for development.
 * It will be **payable upon go live** or completion of 20 hours of development, whichever is earlier. This will include **design, strategy, coordination and discussion** calls, basically the **nett time spent** on this project by **Imran and his team**.

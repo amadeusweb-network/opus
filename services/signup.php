@@ -20,6 +20,7 @@ renderAny(__DIR__ . '/signup--meta==.md');
 echo htmlUX::valueOf(htmlUX::cbCLOSE);
 
 $op = ENGAGESANSCB . '%engage-note-above%' . implode(NEWLINES2, $op) . '%engage-note%';
-renderWith($op, renderSET::create(features::engage)->echo()->noParas()->noCB());
+$settings = ['plainReplaces' => ['[new-article-100]' => htmlUX::valueOf(htmlUX::artClose) . htmlUX::article(htmlUX::aSet100)]];
+renderWith($op, renderSET::create(features::engage)->echo()->noParas()->noCB(), $settings);
 
 sectionEnd();
