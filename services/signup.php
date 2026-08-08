@@ -19,8 +19,8 @@ echo htmlUX::valueOf(htmlUX::cbOPEN);
 renderAny(__DIR__ . '/signup--meta==.md');
 echo htmlUX::valueOf(htmlUX::cbCLOSE);
 
-$op = ENGAGESANSCB . '%engage-note-above%' . implode(NEWLINES2, $op) . '%engage-note%';
-$settings = ['plainReplaces' => ['[new-article-100]' => htmlUX::valueOf(htmlUX::artClose) . htmlUX::article(htmlUX::aSet100)]];
+$op = engageable::noCB . '%engage-note-above%' . implode(NEWLINES2, $op) . '%engage-note%';
+$settings = [replacer::plainReplaces => ['[new-article-100]' => htmlUX::valueOf(htmlUX::artClose) . htmlUX::article(htmlUX::aSet100)]];
 renderWith($op, renderSET::create(features::engage)->echo()->noParas()->noCB(), $settings);
 
 sectionEnd();

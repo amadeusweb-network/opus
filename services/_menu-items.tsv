@@ -1,19 +1,21 @@
 #slug	name	sno
-intro	All Opus Forms	1
-~Development		
-signup	Join the Network, Undestand it's Nuances	2
-strategy	Discuss Strategy with the Core Team	3
-marketing briefing	Jumpstart your Marketing	3b
-content	Suggest / Add Content	4
-add-page	Add an Event / Article	4b
-sitemap	Plan for 3 Years	5
-site-and-presence	How to Establish and Online Presence	5b
-~Post Start		
-execution	Development and Go Live	6
-posters	Design Posters and Graphics	7
-training	Help with Training	8
-operations	Plan for Operations (BaU)	9
-~General		
-feedback-on-process	Help Us Improve	10
-healing	Help In Healing	11
-mentoring	Offer or Request Mentoring	12
+~1 Development		
+home	All Opus Forms	1.1
+signup	Join the Network, Undestand it's Nuances	1.2
+~2 Planning		
+strategy	Discuss Strategy with the Core Team	2.1
+marketing briefing	Jumpstart your Marketing	2.2
+sitemap	Plan for 3 Years	2.3
+~3 Development		
+content	Suggest / Add Content	3.1
+add-page	Add an Event / Article	3.2
+site-and-presence	How to Establish an Online Presence	3.3
+~4 Post Start		
+execution	Development and Go Live	4.1
+posters	Design Posters and Graphics	4.2
+training	Help with Training	4.3
+operations	Plan for Operations (BaU)	4.4
+~5 General		
+feedback-on-process	Help Us Improve	5.1
+healing	Help In Healing	5.2
+mentoring	Offer or Request Mentoring	5.3
