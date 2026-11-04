@@ -3,6 +3,7 @@
 A setup fee of 3k is requested at this stage, payable to either Sukaina Namazi or Imran Ali Namazi before we begin the work. This is will be adjusted in the final amount.
 
 ## To Imran / Sukaina
+> %upi-dawn-textbox%
 > %upi-imran-textbox%
 > %upi-uma-textbox%
 
@@ -22,6 +23,8 @@ Kindly dont mistake us, ours is an eager to serve network that simply cannot aff
 [new-article-100]
 
 ## Payments and Clarification
+
+<u>Oct 2026:</u> This is now amended to 15k installments in advance.
 
 * If needed, kindly tick this point and **ask any clarifications** on our fee structure.
 * An amount of 10k non returnable toward **annual hosting and platform fees** is required when we begin development.
