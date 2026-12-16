@@ -6,5 +6,5 @@
 * Courses to be created from your body of work / knowledge. Outline of it to be public domain, 1-1 and group engagemnt on your terms.
 * Give your time to train newbies (freely / chargeable to your taste).
 * Sanity testing of your site from time to time. Data / Content can never get corrupted but there may sometimes be breaking chages.
-* Agree to use [one of these](%url%services/BTNWARNING~~TARGETNEW) for all communications.
-* You may [refine the process](%url%services/feedback-on-process/BTNSUCCESS~~TARGETNEW) thus helping us.
+* Agree to use [one of these](%url%services/BTNWARNINGNEWTAB) for all communications.
+* You may [refine the process](%url%services/feedback-on-process/BTNSUCCESSNEWTAB) thus helping us.

@@ -8,7 +8,7 @@ We do not provide services or support unless you do at least one of the followin
 
 * Join US - _seek help from us_
 * Seek to support others - _give help in return_
-* [Make a goodwill gesture](%url%/2025/courtesies/whatis/a-token-of-goodwill/BTNINFO~~TARGETNEW) - _go pay it forward_
+* [Make a goodwill gesture](%url%/2025/courtesies/whatis/a-token-of-goodwill/BTNINFONEWTAB) - _go pay it forward_
 
 And that you agree
 
